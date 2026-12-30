@@ -7,7 +7,7 @@ export default function AuthenticateSkillsSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left side images - pre-tilted PNGs displayed clearly without extra rotation or heavy overlap */}
           <div className="lg:col-span-4 grid grid-cols-2 gap-3 sm:gap-4 items-center">
-            <div className="animate-float transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
+            <div className="transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
               <Image
                 src="/images/homepage/skills_1.png"
                 alt="Professional working at night"
@@ -16,7 +16,7 @@ export default function AuthenticateSkillsSection() {
                 className="w-full h-auto max-h-[280px] sm:max-h-[320px] object-contain mx-auto drop-shadow-md"
               />
             </div>
-            <div className="animate-float-delay-1 mt-6 sm:mt-8 transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
+            <div className="mt-6 sm:mt-8 transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
               <Image
                 src="/images/homepage/skills_2.png"
                 alt="Professional in tech environment"
@@ -44,7 +44,7 @@ export default function AuthenticateSkillsSection() {
 
           {/* Right side images - pre-tilted PNGs displayed clearly without extra rotation or heavy overlap */}
           <div className="lg:col-span-4 grid grid-cols-2 gap-3 sm:gap-4 items-center">
-            <div className="animate-float-delay-1 transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
+            <div className="transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
               <Image
                 src="/images/homepage/skills_3.png"
                 alt="Professional at workstation"
@@ -53,7 +53,7 @@ export default function AuthenticateSkillsSection() {
                 className="w-full h-auto max-h-[280px] sm:max-h-[320px] object-contain mx-auto drop-shadow-md"
               />
             </div>
-            <div className="animate-float-delay-2 mt-6 sm:mt-8 transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
+            <div className="mt-6 sm:mt-8 transition-transform duration-300 hover:scale-105 hover:-translate-y-1">
               <Image
                 src="/images/homepage/skills_4.png"
                 alt="Business professional looking at digital interface"
